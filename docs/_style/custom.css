@@ -54,7 +54,7 @@ input {
   border-width: 1px;
   border-style: solid;
   border-color: #dfe2e5;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .markdown-section blockquote {
